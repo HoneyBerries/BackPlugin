@@ -1,0 +1,10 @@
+name: BackPlugin
+version: '${project.version}'
+description: ${project.description}
+main: me.pepmon270.backPlugin.BackPlugin
+api-version: '26.3'
+authors: [pepmon270]
+commands:
+  back:
+    description: Teleports you back to your last location.
+    usage: /back
