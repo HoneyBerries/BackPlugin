@@ -10,9 +10,10 @@ There is no configuration and no permission node: every player can use `/back`.
 
 ## How it works
 
-- While you move, BackPlugin remembers your position (updated on every `PlayerMoveEvent`). `/back` teleports you to the most recent one.
-- Locations are kept in memory only, keyed by player name, so they are lost on restart.
-- Folia is not supported (it uses the global Bukkit scheduler and synchronous teleports).
+- Whenever you move or turn your head, BackPlugin saves your new position. `/back` teleports you to the most recent one.
+- Only the single latest position is kept, and it is overwritten on every step. So `/back` is not a history of earlier places: once you move after being teleported, the old spot is gone.
+- Locations are kept in memory only, keyed by player name, so they are lost on restart (and a player who changes their name starts fresh).
+- Folia is not supported. The plugin uses the global Bukkit scheduler and synchronous teleports, and it does not declare Folia support.
 
 ## Build
 
